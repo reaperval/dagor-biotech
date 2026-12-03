@@ -1,5 +1,5 @@
 import { useLanguage } from '../i18n/LanguageContext.jsx';
-import Banner from './Banner.jsx';
+import logo from '../assets/logo.png';
 import useActiveSection from '../hooks/useActiveSection.js';
 
 export default function Header({ theme, onToggleTheme }) {
@@ -15,7 +15,9 @@ export default function Header({ theme, onToggleTheme }) {
   return (
     <header className="header">
       <div className="header__top container">
-        <Banner />
+        <a className="header__brand" href="#about">
+          <img src={logo} alt="DAGOR Solutions" />
+        </a>
         <div className="header__controls">
           <div className="language-switch" role="group" aria-label="Language">
             {languages.map((code) => (

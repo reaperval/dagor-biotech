@@ -11,12 +11,10 @@ export default function Banner() {
   };
 
   return (
-    <a
-      className="header__banner"
-      href="#about"
-      style={ratio ? { aspectRatio: ratio } : undefined}
-    >
-      <img src={banner} alt="DAGOR Solutions" onLoad={handleLoad} />
-    </a>
+    <div className="container banner-wrap">
+      <div className="banner" style={ratio ? { aspectRatio: ratio } : undefined}>
+        <img src={banner} alt="DAGOR Solutions" onLoad={handleLoad} />
+      </div>
+    </div>
   );
 }

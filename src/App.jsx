@@ -3,6 +3,7 @@ import Hero from './components/Hero.jsx';
 import Catalog from './components/Catalog.jsx';
 import Contacts from './components/Contacts.jsx';
 import useTheme from './hooks/useTheme.js';
+import Banner from './components/Banner.jsx';
 
 export default function App() {
   const { theme, toggleTheme } = useTheme();
@@ -11,6 +12,7 @@ export default function App() {
     <>
       <Header theme={theme} onToggleTheme={toggleTheme} />
       <main>
+        <Banner />
         <Hero />
         <Catalog />
       </main>
