@@ -1,6 +1,6 @@
 :root {
   --font: Bahnschrift, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
-  --header-height: 7rem;
+  --header-height: 9.5rem;
 }
 
 :root[data-theme='light'] {

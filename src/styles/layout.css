@@ -17,15 +17,18 @@
 
 .banner-wrap { padding-top: 2rem; }
 
-.banner {
-  width: 100%;
-  aspect-ratio: 5 / 1;
+.header__banner {
+  flex: 1;
+  min-width: 0;
+  display: block;
+  height: 5rem;
+  line-height: 0;
   overflow: hidden;
   background: #000;
   border-bottom: 3px solid var(--accent);
 }
 
-.banner img {
+.header__banner img {
   display: block;
   width: 100%;
   height: 100%;
@@ -33,13 +36,11 @@
   object-position: center;
 }
 
-.header__brand { display: block; line-height: 0; }
-.header__brand img { height: 2.5rem; width: auto; display: block; }
-
 .header__controls {
   display: flex;
   align-items: center;
   gap: 0.75rem;
+  flex-shrink: 0;
 }
 
 .language-switch {
@@ -163,7 +164,7 @@
 .footer__brands img { height: 100%; width: auto; display: block; }
 
 @media (max-width: 760px) {
-  :root { --header-height: 6.5rem; }
+  :root { --header-height: 12rem; }
   .hero { grid-template-columns: 1fr; gap: 2.5rem; padding-top: 3rem; padding-bottom: 3rem; }
   .hero__facts { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); }
   .theme-toggle { padding: 0.35rem 0.5rem; font-size: 0.8rem; }
